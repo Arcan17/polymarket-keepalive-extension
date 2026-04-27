@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Polymarket Live Keep-Alive",
+  "version": "1.0",
+  "description": "Mantiene el feed live de Polymarket siempre activo sin congelarse.",
+  "permissions": ["alarms", "tabs"],
+  "host_permissions": ["https://polymarket.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://polymarket.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
